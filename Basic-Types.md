@@ -80,3 +80,7 @@ Now, try these in the online playground yourself.
     print( type("3.14") )
 
 Try to predict the results by yourself first, and then compare your prediction with the real result.
+
+Note: in the example above, we added extra space around the `type(...)` part, 
+only to help you to differentiate them between others. In practice we do not normally do so,
+so those lines in real program would look like `print(type(123))` and the result would be the same.
