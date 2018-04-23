@@ -29,6 +29,54 @@ while condition:  # In this line, Python will check that condition and see if it
 do_this_after_the_loop
 ```
 
+
+What could go wrong?
+--------------------
+
+When using loops, you could make some mistake and unintentionally program an infinite loop.
+Imagine that you incorrectly wrote the condition in previous example as `while count < 10`,
+in such case that condition would always be True. So when you run your program,
+it would print these on screen:
+
+```
+3
+2
+1
+0
+-1
+-2
+-3
+...
+```
+
+Note that a computer works very fast. It can run hundreds of lines of code in seconds.
+Sometimes it works so fast that it would be busy preparing thousands of lines to be showed,
+so busy that your computer becomes unresponsive (because you told it to concentrate on the loop),
+and during that period you may or may not actually see any output on screen.
+In such case, you would probably need forcefully close your program, say,
+by closing the browser tab which is busy running your program in the playground.
+
+Another error is that you could accidentally forget the entire `count = count - 1` line,
+in such case the variable "count" would always remain 3 thus always meet the condition `count > 0`.
+In either case, when you run your program, the output would become:
+
+```
+3
+3
+3
+3
+3
+...
+```
+
+Again, this could make your computer become unresponsive and you would have to shut down the tab.
+
+Don't worry though. This kind of infinite loop error itself will not damage your computer.
+Here you just need to have a mindset "computers are very fast;
+if my program runs for too long without generating output,
+I might have an infinite loop error somewhere, and I need to debug".
+
+
 `while True` and `break`
 ------------------------
 Since the condition part can actually be any boolean expression,
@@ -53,8 +101,9 @@ print("Go!")
 
 This example works exactly the same as the first example, because those `if count <= 0: break`
 part is also exactly how Python actually handles the `while count > 0` part in the first example.
-But obviously the second example becomes longer, even if we remove all the comments.
-So, "what is the point?", you may ask.
+But obviously the "while True" example becomes longer, even if we remove all the comments.
+Not only that, now you have one more potential bug to worry: if you happen to forget the `break` part,
+your program becomes an infinite loop. So, "what is the point to use this style?", you may ask.
 
 The advantage of the "while True" style loop, is when you do not know the exit condition beforehand.
 For example:
