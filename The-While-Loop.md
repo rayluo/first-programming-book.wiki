@@ -105,9 +105,109 @@ But obviously the "while True" example becomes longer, even if we remove all the
 Not only that, now you have one more potential bug to worry: if you happen to forget the `break` part,
 your program becomes an infinite loop. So, "what is the point to use this style?", you may ask.
 
-The advantage of the "while True" style loop, is when you do not know the exit condition beforehand.
-For example:
+The answer is sometimes we want the flexibility from the `while True` and `if condition: break` loop.
+
+* You could choose to put the `if condition: break` part at anywhere inside the loop,
+  rather than at the beginning.
+  That being said, it is better if you can manage to put the condition at the `while` and avoid `break`.
 
 Exercise: "find the smallest x so that 1+2+3+4+...+x >= 100".
-In such case, you can not easily write a loop as "while x < some_big_number:" because you don't know it.
-So the proper way is to use the infinite loop, and break it when the running total meets the condition.
+In this case, you can not write a loop as `while x < some_big_number` because you don't know that number,
+so you may choose to use `while True` and then do your `if condition: break` later within the loop.
+On the other hand, you can figure out you could use total as the condition in the `while`.
+Go try it by yourself, and then you can compare your 2 solutions. Which one do you like more?
+
+* In some other cases, you really won't know the condition before hand,
+  so the `while True` and `if condition: break` pattern may seem inevitable.
+
+Example: Let's write an echo program. It will receive whatever you type, and repeat it,
+until you type a secret word to tell it to stop.
+
+Before we actually start to write that program, let's learn a new tool first.
+There is a way to let Python to show a message on the screen, wait for you to type something,
+and then receive your input (which is treated as a string), and then give that string to your program.
+
+```python
+name = input("What is your name?")
+print("Hello", name)
+```
+
+So we can now write our echo program like this:
+
+```python
+while True:  # Because we won't know when to stop
+    thing = input("Please type something")
+    print(thing)  # If you want, you can try print(type(thing)) too
+    if thing == "bye":  # So the "bye" is that magic exit word
+        break
+print("The End")
+```
+
+However, there is still a way to avoid using the
+`while True` and `if condition: break` style. See the following program.
+
+```python
+thing = "any initial content, as long as not the magic exit word"
+while thing != "bye":  # So the "bye" is the magic exit word
+    thing = input("Please type something")
+    print(thing)  # If you want, you can try print(type(thing)) too
+print("The End")
+```
+
+I would like the second approach better.
+Now at least you have learned both styles.
+
+
+More on input("..."), and learn int("...")
+------------------------------------------
+Let's try to learn something right from a sample program.
+
+```python
+answer = input("What is your age?")
+print("Oh you are", answer, "years old now")
+
+# One thing though, even though you type a digit,
+# input(...) still treats it as a string and returns it as a string
+print(type(answer))
+
+# So what if you want to do some calculation with it?
+# The following line won't work. Go try it and see what will happen:
+print("So next year you will be", answer + 1, "years old")
+
+# Luckily, there is another new tool, int(a_string),
+# which can turn a string into an integer, if possible.
+age = int(answer)
+print("So next year you will be", age + 1, "years old")
+
+# By the way, attempting int("non-digit letter") will usually give you an error,
+# and rightfully so.
+int("non-digit letter")
+```
+
+
+random
+------
+Another fun feature is to generate random numbers.
+There are some more concepts here, but for now,
+let's just say it requires you to write this line once,
+ideally at the very beginning of your program:
+
+```python
+import random
+```
+
+And then you can use the following line as many times as you want:
+
+```python
+x = random.randint(1, 5)  # It will generate a random number x, such that 1 <= x <= 5
+print(x)
+# Of course, you can try different range numbers as input and it will do its job
+```
+
+Exercise: Guess my number
+-------------------------
+
+Now you have learned enough to write a fun program.
+Your computer (i.e. your program) will generate a random number between 1 and 100.
+You will make a guess, your program will tell you either "too big" or "too small",
+until you eventually guess it correctly.
