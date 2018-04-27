@@ -59,13 +59,13 @@ Syntax Error: invalid syntax
 
 * There is a concept of "reserved words" in Python (and many other programming language).
   Those are words that already have a special meaning, therefore been "reserved",
-  and can not be used as variable names. So far we know one of such reserved words,
-  it is `print`. In the future you will learn more.
+  and can not be used as variable names. So far we know some reserved words, such as `if`.
+  In the future you will learn more.
 
 ```
     a = 123
-    print = 456  # If you try this line, you will see:
-          ^
+    if = 456  # If you try this line, you will see:
+       ^
 Syntax Error: invalid syntax
 ```
 
@@ -74,12 +74,20 @@ Syntax Error: invalid syntax
 > In the first example, it points to (the end of) the variable name,
 > that is the Python telling you "hey I don't think this thing is a variable".
 > In the second example, it points to the equals mark, meaning
-> "OK I understand the previous word `print` as you want me to print something,
+> "OK I understand the previous word `if` as you seemingly want me to check condition,
 > but why do you mention an equals mark here?
-> That is not how `print(...)` supposed to look like".
+> That is not how `if condition` supposed to look like".
 >
 > So this little example gives you an idea what a reserved word would mean for Python,
 > and that's why we can not use them as variable names.
+
+* Some other words, such as `print`, can be used as a variable name
+  (unless you are using older version of Python), for example,
+  Python won't complain if your program write this line `print = 123`.
+  However it is still a bad idea because from now on,
+  `print` becomes a variable in your program,
+  and your program will never have a way to actually print anything to the screen.
+  So, in general, do not reuse any existing names as a new variable name.
 
 * Use a descriptive name for your variable,
   so that your programs can easily be understood.
