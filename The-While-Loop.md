@@ -191,7 +191,7 @@ Another fun feature is to generate random numbers.
 There are some more concepts here, but for now,
 let's just say it requires you to write this line once,
 ideally at the very beginning of your program:
-
+When you 
 ```python
 import random
 ```
@@ -211,3 +211,60 @@ Now you have learned enough to write a fun program.
 Your computer (i.e. your program) will generate a random number between 1 and 100.
 You will make a guess, your program will tell you either "too big" or "too small",
 until you eventually guess it correctly.
+
+After you get your program working, let's polish it a little bit. Here are some ideas.
+
+* Let your program introduce the game to its player. Print something like
+  "Now I have prepared a number between 1 to 100. Go ahead to guess it."
+* During each guess, if the user accidentally input a number out of the overall range,
+  let your program to remind him/her "The number is within the range 1 to 100".
+* If the player failed to identify the number in, say, 10 attempts,
+  your program discloses the number and ends the game.
+
+
+DRY and WET
+-----------
+
+Now, imagine a 1st grader is eager to try out your game,
+but he is not yet good at numbers with that large range.
+Can you modify your program to operate in a smaller range, say, from 1 to 20?
+
+Now pause here, run and test your program.
+
+How many occurrences of `100` are in your program that need to be changed to `20`?
+Did/could you accidentally leave out a place or two?
+Why caused such problem or risk? How to avoid that in the future?
+
+---
+
+The truth is, if your program contains multiple occurrences of same content,
+and later you have a need to adjust all of them, you risk forgetting some of them.
+The solution is to organize your program so that it does NOT repeat your code in the first place.
+This is a very important rule: **Don't Repeat Yourself (DRY)**.
+
+If your program is not DRY, then it is a WET one, which is bad.
+WET stands for either "write everything twice", "we enjoy typing" or "waste everyone's time".
+
+In our Guess-My-Number, the fix to the WET number limit is simple, use a variable will DRY it.
+Later you will see other forms of WET program and learn different way to make them DRY.
+Nonetheless, the important takeaway today is: WET is bad, let's be DRY.
+
+
+Exercise 2: Guess Your Number
+-----------------------------
+Just for fun, now you can write another program to do the other way around:
+to guess a number chosen by you.
+
+
+More Exercises
+--------------
+* Write a program that asks the user for a number n and prints the sum of the numbers 1 to n.
+  (You can try to solve it in 2 different ways, with and without a loop.)
+* Modify the previous program such that only multiples of three or five are considered in the sum,
+  e.g. 3, 5, 6, 9, 10, 12, 15 for n=17
+* Write a program that prints a multiplication table for numbers up to 9
+* Write a program to determine the number you input is a prime number or not.
+* Write a program that prints the first 100 Fibonacci numbers.
+  The first two Fibonacci numbers are 1 and 1.
+  The `n+1`-st Fibonacci number can be computed by adding the n-th and the `n-1`-th Fibonacci number.
+  The first few are therefore 1, 1, 1+1=2, 1+2=3, 2+3=5, 3+5=8.
