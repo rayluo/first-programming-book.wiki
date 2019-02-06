@@ -97,6 +97,15 @@ You can also use `and`, `or`, `not` to connect multiple logical expressions into
 Have you figured out the result value of the expressions above? Go check it in
 [online playground](https://trinket.io/embed/python3/c636463f9a).
 
+Interestingly, string types also support comparison.
+They are compared lexicographically, also known as "dictionary order". Try it out.
+
+    print("a" < "b")
+    print("aaa" < "aab")
+    print("A" < "a")
+    print("apple" < "b")
+    print("B" < "apple")
+
 
 Order of Operations
 -------------------
