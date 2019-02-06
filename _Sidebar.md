@@ -9,4 +9,4 @@ Table of Contents
 1. [[Variable and Assignment]]
 1. [[Control Flow: the if statement|Control-Flow-If]]
 1. [[The While Loop]]
-
+1. [[More on Strings]]
