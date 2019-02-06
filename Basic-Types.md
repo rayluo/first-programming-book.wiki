@@ -11,7 +11,7 @@ Numbers can be integers. Note that long numbers do NOT contain comma in the midd
     -1
 
 or decimals (which in the programming world are typically named as a
-"floating point number" or simly a "float", because the decimal point can "float",
+"floating point number" or simply a "float", because the decimal point can "float",
 such as what the
 [scientific notation](https://en.wikipedia.org/wiki/Scientific_notation) does):
 
