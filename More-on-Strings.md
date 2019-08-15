@@ -100,9 +100,19 @@ and then `print(...)` the result of following methods.
 You can even just create a string "whatever" and then call its method,
 for example `print( "Hello".lower() )`.
 
-Here are some of the most common string methods:
+Here are some of the most common string methods.
 
-* `s.lower()`, `s.upper()` -- returns the lowercase or uppercase version of the string
+* `s.find('other')` -- searches for the given other string within s,
+  and returns the first index where it begins or -1 if not found
+* `"other" in s` -- This one is technically NOT a *method*, but we mention it here,
+  because it behaves almost same as `s.find("other")` except it does not return an index.
+  Instead it would return a boolean True when "other" can be found inside `s`.
+  Also, the opposite of `"other" in s` can be either `not "other" in s`,
+  or `"other" not in s`.
+* `s.isalpha()` and `s.isdigit()` and `s.isspace()` etc.
+  -- tests if all the string chars are in the various character classes
+* `s.startswith('other')`, `s.endswith('other')`
+  -- tests if the string starts or ends with the given other string
 * `s.strip('unwanted letters')`
   -- returns a new string with those letters occurred inside 'unwanted letters'
   AND located at the start and end of `s` removed.
@@ -110,18 +120,16 @@ Here are some of the most common string methods:
   As a convenient special case s.strip() (with no arguments) strip on all whitespace chars.
 * `s.rstrip()` -- same as `s.strip()` but only do the striping at the right hand side
 * `s.lstrip()` -- same as `s.strip()` but only do the striping at the left hand side
-* `s.isalpha()` and `s.isdigit()` and `s.isspace()` etc.
-  -- tests if all the string chars are in the various character classes
-* `s.startswith('other')`, `s.endswith('other')`
-  -- tests if the string starts or ends with the given other string
-* `s.find('other')` -- searches for the given other string within s,
-  and returns the first index where it begins or -1 if not found
-* `"other" in s` -- same as `s.find("other")` but it does not return an index.
-  Instead it would return a boolean True when "other" can be found inside `s`.
-  Also, the opposite of `"other" in s` can be either `not "other" in s`,
-  or `"other" not in s`.
+
+Exercise: Please implement each of the methods above in your own program to do the same effect.
+
+There are more string methods below. You do not need to write your own implementation for them.
+
+* `s.lower()`, `s.upper()` -- returns the lowercase or uppercase version of the string
 * `s.replace('old', 'new')`
   -- returns a string where all occurrences of 'old' have been replaced by 'new'
+
+And the next 2 examples mention a new type named "list". We will have a chapter for *list* later.
 
 * `s.split('delim')` -- returns a list of substrings separated by the given delimiter.
   `'aaa,bbb,ccc'.split(',')` produces `['aaa', 'bbb', 'ccc']`.
@@ -129,5 +137,3 @@ Here are some of the most common string methods:
 * `s.join(list)` -- opposite of split(),
   joins the elements in the given list together using the string as the delimiter.
   e.g. `'---'.join(['aaa', 'bbb', 'ccc'])` produces `"aaa---bbb---ccc"`
-
-Note: the previous 2 examples mention a new type named "list". We will have a chapter for list later.
