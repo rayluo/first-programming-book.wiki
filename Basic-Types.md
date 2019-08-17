@@ -1,19 +1,19 @@
-Basic types: Numbers, Strings
------------------------------
+Basic types: Integer, Float, String
+-----------------------------------
 
 These are some of the basic types in Python.
 
-Numbers can be integers. Note that long numbers do NOT contain comma in the middle:
+Let's start with integers. Note that long numbers do NOT contain comma in the middle:
 
     1
     2
     12345
     -1
 
-or decimals (which in the programming world are typically named as a
+There are also decimals, which in the programming world are named as a
 "floating point number" or simply a "float", because the decimal point can "float",
 such as what the
-[scientific notation](https://en.wikipedia.org/wiki/Scientific_notation) does):
+[scientific notation](https://en.wikipedia.org/wiki/Scientific_notation) does:
 
     0.5
     3.14

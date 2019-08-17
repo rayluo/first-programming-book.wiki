@@ -1,7 +1,7 @@
 Operators by Types
 ------------------
 
-You can use operators to connect suitable types.
+You can use operators to connect values of suitable types.
 It forms an expression, and the result will usually be in the same type, but not always.
 You can use `print(...)` and `print(type(...))` to wrap an expression, in our
 [online playground](https://trinket.io/embed/python3/c636463f9a),
@@ -80,7 +80,18 @@ either `True` or `False`. The 2 values might look like a string, but they are no
 because they are NOT inside quotation mark such as `"True"` or `'False'`.
 These 2 special values are named "boolean".
 
-For example, the following logical expressions all give you a `True`:
+Note that, `print(True)` and `print("True")` display exactly the same on screen.
+Yet again, our friend `type(...)` comes to rescue. Try this:
+
+    print(True)
+    print(type(True))
+    print("True")
+    print(type("True"))
+    print(True == "True")  # The result will be a boolean value False
+
+
+Knowing what boolean is, now let's look into some real world boolean example.
+The following logical expressions all give you a `True`:
 
     print(4 == 1 + 3)
     print(5 != 6)
@@ -88,14 +99,9 @@ For example, the following logical expressions all give you a `True`:
     print(7 <= 8)
     print(8 <= 8)
 
-You can also use `and`, `or`, `not` to connect multiple logical expressions into one:
 
-    print(1 < 2 and "a" != "b")
-    print(1 == 0 or 3 > 2)
-    print(not (1 > 2))
-
-Have you figured out the result value of the expressions above? Go check it in
-[online playground](https://trinket.io/embed/python3/c636463f9a).
+Comparison between Strings
+--------------------------
 
 Interestingly, string types also support comparison.
 They are compared lexicographically, also known as "dictionary order". Try it out.
@@ -105,6 +111,24 @@ They are compared lexicographically, also known as "dictionary order". Try it ou
     print("A" < "a")
     print("apple" < "b")
     print("B" < "apple")
+
+
+`and`, `or`, `not`
+------------------
+
+You can also use `and`, `or`, `not` to connect multiple logical expressions into one:
+
+    print(1 < 2 and "a" != "b")
+    print(1 == 0 or 3 > 2)
+    print(not (1 > 2))
+
+You can even chain unlimited amount of boolean expressions:
+
+    print(1 < 2 and 5 > 4 and 7 < 8)
+    print("a" == "b" or 3 > 4 or 1 < 2)
+
+Have you figured out the result value of the expressions above? Go check it in
+[online playground](https://trinket.io/embed/python3/c636463f9a).
 
 
 Order of Operations
@@ -121,5 +145,13 @@ from the highest to the lowest.
     6. `and` operator
     7. `or` operator
 
+Now, you can know the result of this expression:
+
+    print(1 == 2 or 3 < 4 and not 5 > 6)
+
 And the order can be changed by using brackets pairs `(` and `)`.
+Sometimes you want to add brackets `(` and `)` to make it more clear,
+even when you don't have to. This is the same long expression as the prevoius one:
+
+    print(1 == 2 or (3 < 4 and (not 5 > 6)))
 
