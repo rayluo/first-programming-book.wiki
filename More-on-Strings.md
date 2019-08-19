@@ -5,7 +5,7 @@ In fact, there are many more useful things you can do with strings.
 Length and Indexing
 -------------------
 
-Given a string `s = "whatever content"`, you can know its lenghth by `len(s)`.
+Given a string `s = "whatever content"`, you can know its length by `len(s)`.
 Try wrap it inside a `print(...)` and run it.
 
 A word typically consists of some characters.
@@ -83,7 +83,7 @@ But consider the following example, we use step of 2 to pick every other letter 
                    # which means slice from the very beginning to the very end,
                    # i.e. the entire string,
                    # but then the step 2 means after choosing the 0-th letter "a",
-                   # we would step to 0+2=2 position and pick letter "c", and so on.  
+                   # we would step to 0+2=2 position and pick letter "c", and so on.
     # The result would be "acegikm"
 
 This trick is not used very often, so don't be frustrated if you feel it somewhat challenging.
@@ -126,6 +126,10 @@ Exercise: Please implement each of the methods above in your own program to do t
 There are more string methods below. You do not need to write your own implementation for them.
 
 * `s.lower()`, `s.upper()` -- returns the lowercase or uppercase version of the string
+* `s.capitalize()` -- returns the same string with the first letter in upper case,
+   for example, "hello world".capitalize() would give you "Hello world"
+* `s.title()` -- returns the same string with the first letter of each word in upper case,
+   for example, "hello world".title() would give you "Hello World"
 * `s.replace('old', 'new')`
   -- returns a string where all occurrences of 'old' have been replaced by 'new'
 
@@ -137,3 +141,25 @@ And the next 2 examples mention a new type named "list". We will have a chapter 
 * `s.join(list)` -- opposite of split(),
   joins the elements in the given list together using the string as the delimiter.
   e.g. `'---'.join(['aaa', 'bbb', 'ccc'])` produces `"aaa---bbb---ccc"`
+
+
+Strings are immutable
+---------------------
+Strings in Python are immutable.
+That means you can not change some characters inside a string.
+
+```python
+s = "hello world"
+s[0] = "H"  # This won't work
+```
+
+If you really want to change a string, the only way is to somehow build a new string.
+
+```python
+s = "hello world"
+t = "H" + s[1:]
+print(t)  # This is a new string
+print(s)  # The original string is still here, unchanged
+print(s == t)  # Gives you a False
+```
+
