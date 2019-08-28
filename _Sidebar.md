@@ -11,4 +11,5 @@ Table of Contents
 1. [[The While Loop]]
 1. [[More on Strings]]
 1. [[The For Loop]]
+1. [[List]]
 
