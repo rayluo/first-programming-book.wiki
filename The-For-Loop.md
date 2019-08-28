@@ -41,6 +41,7 @@ length = len(sentence)
 e_counter = 0
 i = 1
 while i <= length + 1:
+    # print(sentence[i])  # You could add this to debug
     if sentence[i] == "e":
         e_counter = e_counter + 1
 print(e_counter)
@@ -58,13 +59,13 @@ Introducing the `for ... in ...` loop.
 sentence = "the quick brown fox jumps over a lazy dog"
 e_counter = 0
 for letter in sentence:
+    # print(letter)  # You could add this to better understand what is going on
     if letter == "e":
         e_counter = e_counter + 1
 print(e_counter)
 
 # Appreciate how the previous 3 bugs are not even possible in the new For loop!
 ```
-
 
 
 The `break` and `continue`
@@ -130,6 +131,53 @@ for i in range(1, 10, 2):
 ```
 
 `step` can also be negative, and `stop` would be smaller than `start`.
+
+
+Your change to looping variable won't affect a `for` loop
+---------------------------------------------------------
+
+There is another subtle difference between a `for` loop and a `while` loop.
+In a `for` loop, your change to looping variable won't affect how the loop performs.
+
+Let's take a closer look into how a `for` loop compares to a `while` loop, and what it actually does.
+
+| A `while` loop              | A `for` loop          | What the `for` loop does, described in plain-English |
+| ---------------             | ------------          | ---------------------------------------------------- |
+| `i = 0`                     | `for i in range(10):` | Let `i` starts with the FIRST item in this range |
+| `while i < 10:              |                       | And loop until we finish ALL items in that range |
+| <pre>    do_something</pre> | <pre>    do_something</pre> | Do something |
+| <pre>    i = i + 1</pre>    |                       | Ignore `i`'s current value, and let it be THE NEXT item in the range |
+
+The difference becomes obvious when the `do_something` part happens to attemp to change the looping variable `i` itself.
+You can run and compare the following 2 programs. This one:
+
+```python
+i = 0
+while i < 10:
+    # Let's say the do_something part was actually programmed this way
+    i = i * 2
+    print(i)
+
+    i = i + 1
+
+# Is it clear in a glance that how many times this program will loop?
+# What will its outcome be?
+```
+
+And this one:
+
+```python
+for i in range(10):
+    # Let's say the do_something part was actually programmed this way
+    i = i * 2
+    print(i)
+# It is much easier to understand this program,
+# it prints 10 sequential even numbers starting from zero.
+```
+
+To summarize, the `while` loop is more flexible and can be needed at times,
+but in most usual cases, we want our program to be more understandable,
+more predictable, less magic, and less bug. So, go with `for` loop whenever you can.
 
 
 Exercise
