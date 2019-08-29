@@ -250,6 +250,37 @@ Exercise
 * Swap the maximum and minimum value inside a list.
 
 
+Exercise: 100 rooms
+-------------------
+There are 100 rooms in your school building. Each room has a light turned on.
+
+* The 1st security guard patrols every room, and flips the light switch in it.
+* The 2nd security guard patrols every second room, and flips the light switch in it.
+* The 3rd security guard patrols every third room, and flips the light switch in it.
+* ...
+* The 100th security guard patrols every 100th room, and flips the light switch in it.
+
+Now, which rooms would still have its light remains on?
+
+1. Please write a program to perform these process, and then find out the answer.
+
+2. In fact, this puzzle can also be solved without the help of computer,
+   if you can find out the pattern by yourself.
+   Even if you haven't already found that pattern beforehand, at this point
+   you can probably observe that pattern from the output of your previous program.
+   Now, can you write another program to solve this puzzle based on that pattern?
+
+3. Now compare your two different programs, and think about these questions:
+
+* Which program is more readable (meaning, easier to be understood)? Why?
+* Which program is more robust (meaning, less likely to have bug)? Why?
+* If your answer to the above 2 questions are not the same program,
+  what, if any, can you do to improve either of them to make it readable and robust?
+
+There is no single correct answer to the 3rd question above.
+Please discuss with your mentor about your thoughts.
+
+
 Exercise: Sort a list
 ---------------------
 Let's say there is a list as [3, 8, 9, 2, 5, 1, 4, 6, 0, 7].
