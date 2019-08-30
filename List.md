@@ -224,7 +224,7 @@ You can delete item(s) from a list.
 ```python
 names = ["Amy", "Bob", "Cathy", "David", "Edward"]
 names.pop(2)  # Delete item whose index is 2; You can also use: del names[2]
-print(names)
+print(names)  # It will NOT form a "hole" inside the list. It simply shrinks.
 
 names.remove("Bob")  # Remove an item same as "Bob".
                      # It will give you a ValueError if "Bob" doesn't exist.
