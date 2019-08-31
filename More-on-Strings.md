@@ -2,6 +2,51 @@ In some earlier chapters, we learned strings and some of their operators.
 In fact, there are many more useful things you can do with strings.
 
 
+Multi-line Strings
+------------------
+We've seen single line strings, wrapped inside a pair of double-quotation marks,
+like `"this"`, or inside a pair of single-quotation marks, like `'that'`.
+There can also be multiple-line strings,
+wrapped inside a pair of THREE double-or-single quotation marks.
+Inside such string, you can even include normal single-or-double quotation marks.
+
+```python
+# Don't let the ending four quotation marks trick you.
+# In such case, the actual paragraph will contain only one quotation mark.
+paragraph = """Amy asks, "What are you doing, Becky?"
+Becky replies, "I'm programming.""""
+print("BEGIN" + paragraph + "THE END")
+
+# You probably won't mind to have extra leading and ending new line
+# so that your paragraph and your program look more tidy.
+paragraph2 = '''
+Amy is curious, "Is that fun?"
+Becky smiles, "You bet!"
+'''
+print("BEGIN" + paragraph2 + "THE END")
+```
+
+Even though your program may not really need to use multi-line string,
+you may use them during debugging, to "comment out" part of the codes.
+Just make sure the starting triple quotation marks have same indentation level,
+so that you effectively define a multi-line string inside your program,
+it is just that your program won't actually use it.
+
+```python
+if True:
+    print("hello ")
+    """
+    print("a ")
+    print("b ")
+    print("c ")
+    """
+    print("world ")
+
+    # If that commended-out block happens to already contain """ inside,
+    # you would have to switch your outer wrapper to use ''' instead.
+```
+
+
 Length and Indexing
 -------------------
 
@@ -137,7 +182,30 @@ And the next 2 examples mention a new type named "list". We will have a chapter 
 
 * `s.split('delim')` -- returns a list of substrings separated by the given delimiter.
   `'aaa,bbb,ccc'.split(',')` produces `['aaa', 'bbb', 'ccc']`.
-  As a convenient special case s.split() (with no arguments) splits on all whitespace chars.
+
+  Note that `"3==4".split("=")` and `"3==4".split("==")` generate different results.
+
+  But, as a convenient special case, `s.split()` (with no arguments)
+  splits on all whitespace chars, no matter how many whitespaces there are, so,
+
+  ```python
+  "hello       world".split()
+  ```
+  would still give you `['hello', 'world']`.
+
+  By the way, whitespace includes normal space and the empty lines.
+
+  ```python
+  s = """
+
+  hello
+
+  world
+
+  """
+  print(s.split())  # Gives you ['hello', 'world']
+  print(s.split(' '))  # Not what you would want
+  ```
 * `s.join(list)` -- opposite of split(),
   joins the elements in the given list together using the string as the delimiter.
   e.g. `'---'.join(['aaa', 'bbb', 'ccc'])` produces `"aaa---bbb---ccc"`
