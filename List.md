@@ -22,7 +22,7 @@ laps = [6, 6.5, 5, 8.5, 4]
 
 # In fact you can even mix different types inside a list,
 # although it usually does not make much sense.
-weird = [123, "abc", True, 9.8, False]
+weird = [123, "abc", True, 9.8, None]
 ```
 
 
@@ -224,7 +224,7 @@ You can delete item(s) from a list.
 ```python
 names = ["Amy", "Bob", "Cathy", "David", "Edward"]
 names.pop(2)  # Delete item whose index is 2; You can also use: del names[2]
-print(names)
+print(names)  # It will NOT form a "hole" inside the list. It simply shrinks.
 
 names.remove("Bob")  # Remove an item same as "Bob".
                      # It will give you a ValueError if "Bob" doesn't exist.
@@ -244,10 +244,13 @@ print(names)
 
 Exercise
 --------
-* Given a list of number, calculate their average.
-* Given a list of number, calculate their sum, but excluding the maximum and minimum.
+* Given a list of numbers, calculate their average.
+* Given a list of numbers, calculate their sum, but excluding the maximum and minimum.
   (This is the way some Olympic games use to calculate how well an athlete performs.)
-* Swap the maximum and minimum value inside a list.
+  And, let's call looping from the first item to its last item is looping one time.
+  How many times does your program need to calculate the final result?
+  What is the least amount of loops that your program would possibly need?
+* Given a list of numbers, swap the maximum and minimum value inside a list.
 
 
 Exercise: 100 rooms
@@ -290,4 +293,9 @@ We want the output to be in a list. You can return a new list, if you fell it ea
 Next exercise: If you haven't already, redo the previous exercise.
 This time, the sort process need to happen inside the original list.
 That means, you will need to swap those values until they are in order.
+
+(When this book's writer was a kid, he learned programming and solved puzzles for fun.
+Among them, there was only one real-world puzzle, asked by his school teachers.
+That is, to sort the students' exam score at the end of each school year.
+Certainly one of the way to let you know your learning and skills are really useful. :-) )
 
