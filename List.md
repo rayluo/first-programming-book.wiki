@@ -284,11 +284,20 @@ There is no single correct answer to the 3rd question above.
 Please discuss with your mentor about your thoughts.
 
 
+Exercise: Search inside a sorted list
+-------------------------------------
+If we need to find out whether a specific number exists in an unordered list,
+we have to loop through each item inside this list to see if it is what we want.
+But what if the list is already sorted? We should be able to save many comparing.
+Given a sorted list as [1, 2, 3, 6, 9, 11, 21, 23, 24, 32, 34, 35, 41],
+write a program to detect whether a given number exists in such list.
+
+
 Exercise: Sort a list
 ---------------------
 Let's say there is a list as [3, 8, 9, 2, 5, 1, 4, 6, 0, 7].
-Write a program to sort its items in ascending order, and print the output.
-We want the output to be in a list. You can return a new list, if you fell it easier.
+Write a program to sort its items in ascending order, and the result will be a list.
+You may build a new list, and you don't have to keep the original list unchanged.
 
 Next exercise: If you haven't already, redo the previous exercise.
 This time, the sort process need to happen inside the original list.
