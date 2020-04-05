@@ -1,7 +1,8 @@
 The first sample
 ----------------
 
-![Hello World](https://pbs.twimg.com/profile_images/752912459388841984/aKLwROi_.jpg)
+    hello
+    world
 
 Traditionally, when we are learning how to write our first program,
 we write a program to greet the world by saying "hello world".
