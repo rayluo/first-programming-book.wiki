@@ -191,7 +191,7 @@ Another fun feature is to generate random numbers.
 There are some more concepts here, but for now,
 let's just say it requires you to write this line once,
 ideally at the very beginning of your program:
-When you 
+
 ```python
 import random
 ```
