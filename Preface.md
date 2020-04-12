@@ -15,18 +15,27 @@ While I said "any person", this book is mainly written for young kids, because:
   I started learning programming at the summer of my grade 4,
   built a great interest, actively participated in competitions for years,
   chose it as my major, and ended up becoming a professional programmer.
-  Kids may not necessarily choose the same path and same goal but,
-  it does not harm to try the beginning part to take a peek of a whole new world.
+  Kids do not have to choose and continue on the same path,
+  but it does not harm to try the beginning part to take a peek of a whole new world.
   Pretty much like learning piano, chess, painting. Do it just for fun!
   (Of course, if you are an adult with the curiosity, you are also welcome!)
 
 * There are plenty of books about programming out there,
-  some of them are quite good, but I did not see a book written for children.
-  My goal is not to train the readers to become a professional in this book.
+  some of them are quite good, but few of them were written for children.
+  This book does not necessarily aim to train readers to become a professional.
+  Therefore, this is not a dictionary-style of book. It won't cover all tech details.
   Instead, I try to write a most easily pick up "programming 101".
-  So I will purposely avoid covering all details.
-  Instead I will provide just minimal concepts for you to get started and enjoy.
+  Each chapter just provides minimal concepts enough for you to complete exercises
+  in this and following chapters, and start enjoying programming right away.
   Readers do not need to have any programming knowledge before reading this book.
+
+* Although I said this book "does *not necessarily* train readers to become professionals",
+  it does not mean it is not a serious book.
+  What separates top programmers and the normal programmers,
+  is never about knowing/remembering more commands and then throwing them together.
+  It is about establishing some mindsets to organize your program in an optimal way.
+  This book tries to instill those mindsets from your early programming days.
+
 
 And there are many different programming languages in the world.
 This book chooses a programming language named [Python](www.python.org).
