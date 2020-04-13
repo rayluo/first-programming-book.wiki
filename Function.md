@@ -10,18 +10,18 @@ Also, it is difficult to allow a different human to modify and use our program,
 unless that person is also capable to do some programming.
 
 Since then, we learned to use something like `year = input("Type your year?")`
-to accept a whatever new input the human user gives.
+to accept a whatever new input a human user provides.
 Our program remains unchanged. And that makes a huge difference.
 Because once our program is fully tested and then never got modified,
-we'd be confident that it would remain correct forever.
-Now, even non-programmer can run our program and enjoy its functionality.
+we can be confident that it would remain correct forever.
+And, even non-programmer can run our program and enjoy its functionality.
 
 > Fun facts:
 > That is also the same idea of how the warranty of almost every products work.
 > The manufactory produces a product, such as a TV, a clock, a smartphone, etc.,
-> and is confident at its quality by promising to provide free fix for future error,
-> as long as the user did not break a seal covering its screws and open the product.
-> You see, the quality of a product is guaranteed when it will not be modified.
+> and is confident of its quality by promising free fix to future error,
+> as long as the user would not break a seal covering its screws to open the product.
+> You see, the quality of a product is guaranteed when it has not been modified.
 
 Similarly, what if we could somehow pack our program as a reusable mini-program,
 which would accept new input from another program (rather than from a human),
@@ -139,7 +139,7 @@ and understand what is a function's **signature** and **body**.
 # * The keyword def,
 # * the function name,
 # * a pair of round parentheses enclosing zero or multiple parameters,
-    which are represented by their variable names,
+#   which are represented by their variable names,
 # * and then a colon,
 #
 # together they define a function's "user manual" to the user.
@@ -161,9 +161,9 @@ def divide(divident, divisor):
 
     quotient = divident / divisor
         # Parameters defined in signature would automatically become variables,
-        # with a value provided by the function user.
+        # with a value provided by the function caller.
 
-    return quotient  # Keyword "return" exits this function, and returns a value
+    return quotient  # Keyword "return" exits this function,
         # and returns the content of whatever expression you asked it to return.
         # In this case, it returns the content of variable "quotient".
 
@@ -188,7 +188,7 @@ and see what would happen.)
     result = divide(12, 2)
     print(result)
     print(divide(9, 3))
-    print(add(result, 3))
+    print(divide(result, 3))
 ```
 
 
