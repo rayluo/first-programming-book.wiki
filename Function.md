@@ -192,8 +192,8 @@ and see what would happen.)
 ```
 
 
-Exercises
----------
+Exercises A: Define functions
+-----------------------------
 
 * Can you write a function to accept a number as degree Celsius,
   and return a number as degree Fahrenheit? And another function for F-to-C?
@@ -243,7 +243,16 @@ Exercises
 * Write a function `is_prime(number)` to accept an integer as input,
   and returns a boolean of whether the input number is a prime number or not.
 
-* Write a program (rather than a function) to find all prime numbers between 1 to 100.
+
+Exercise B: Write a program based on existing function
+------------------------------------------------------
+
+* We already have a `is_leap_year(year)` function.
+  Write a program to find all leap years between 1599 to 2020.
+
+* We already have a `is_prime(number)` function.
+  Write a program (rather than a function) to find all prime numbers between 1 to 100.
+
   Comparing to how you would have to do it without a function, is it much easier,
   when we already have a reusable building block `is_prime(number)` this time?
 
