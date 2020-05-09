@@ -13,4 +13,5 @@ Table of Contents
 1. [[The For Loop]]
 1. [[List]]
 1. [[Function]]
+1. [[Function and Scopes]]
 
