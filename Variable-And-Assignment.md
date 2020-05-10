@@ -2,10 +2,13 @@ How Variable and Assignment work?
 ---------------------------------
 
 If you have already learned some algebra, the variable concept is nothing new.
-Think variable as a bucket with a name, and it can be filled with anything.
-So that later you can use the name to refer to this bucket, and get its content.
+Think variable as a sticky-note with a name, such as `yellow`, `blue`, etc.,
+and you can write whatever content on it.
+So that later you can use the name to refer to that note,
+such as "let me pick up my `blue` note",
+and read its content, "oh, it says I plan to play soccer today".
 
-When you put something into a bucket, you "assign" that thing to this variable.
+When you write something onto a note, you **assign** that thing to this variable.
 Go test this program in the playground. You can do copy-and-paste to save some typing.
 Read all the comments inside, and understand them.
 
