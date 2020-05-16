@@ -16,4 +16,5 @@ Table of Contents
 1. [[Function and Scopes]]
 1. [[More on Functions]]
 1. [[Test a Function]]
+1. [[Exercises]]
 
