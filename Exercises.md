@@ -53,3 +53,34 @@ a program takes too much time and/or storage to run.)
 Instead of using modulo operation `%` to determine whether a number has a factor,
 you can use `range(start, stop, step)` to directly find all the non-prime positions.
 
+Game: Guess a word
+------------------
+
+The program somehow chooses a word, and then a human player guesses it, letter by letter.
+It is demonstrated in the following example.
+
+```
+['?', '?', '?', '?', '?']  Chances left: 9
+Guess a letter or the whole word: a
+
+['a', '?', '?', '?', '?']  Chances left: 8
+Guess a letter or the whole word: e
+
+['a', '?', '?', '?', 'e']  Chances left: 7
+Guess a letter or the whole word: i
+
+['a', '?', '?', '?', 'e']  Chances left: 6
+Guess a letter or the whole word: p
+
+['a', 'p', 'p', '?', 'e']  Chances left: 5
+Guess a letter or the whole word: apple
+
+You won!
+```
+
+For now, the programmer can hard-code a word inside the program,
+and let another player to guess it.
+
+In future, we will learn how to read many words from a large file,
+and then randomly choose one word from them.
+
