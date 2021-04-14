@@ -9,8 +9,10 @@ we write a program to greet the world by saying "hello world".
 
 Our first program contains 2 lines as below:
 
-    print("hello")
-    print("world")
+```python
+print("hello")
+print("world")
+```
 
 Now, how to let the computer run this program? There are at least 2 different ways.
 
