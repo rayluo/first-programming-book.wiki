@@ -120,8 +120,8 @@ So the following program works exactly the same as the first sample in this page
 
     # This is my first program
     # The next line will show a word "hello"
-    print "hello"
-    print "world"  # This line will show a word "world"
+    print("hello")
+    print("world")  # This line will show a word "world"
     # So now you see a comment can occupy an entire line,
     # or appear at the end of line
 
