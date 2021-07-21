@@ -93,8 +93,8 @@ It is just that its result will always be `None`, so we don't bother storing it.
 You can confirm this by storing its result into a variable and print it later.
 
 ```python
-    result = print("hello world")
-    print(result)
+result = print("hello world")
+print(result)
 ```
 
 There are many more functions available. We will identify them when we meet them.
@@ -103,11 +103,11 @@ followed by a pair of parentheses wrapping zero or more parameters.
 For example, these are some more functions which you might not have seen before:
 
 ```python
-    # You can print(...) each of the following example to see the function result
-    abs(-2)  # Returns the absolute value of a number
-    max([1, 5, 2, 9, 2])  # Accepts a list, and return the maximum item from it
-    min([1, 5, 2, 9, 2])  # Accepts a list, and return the minimum item from it
-    str(123)  # Convert something else to a string
+# You can print(...) each of the following example to see the function result
+abs(-2)  # Returns the absolute value of a number
+max([1, 5, 2, 9, 2])  # Accepts a list, and return the maximum item from it
+min([1, 5, 2, 9, 2])  # Accepts a list, and return the minimum item from it
+str(123)  # Convert something else to a string
 ```
 
 
@@ -185,10 +185,10 @@ and run the program again to see the effect.
 and see what would happen.)
 
 ```python
-    result = divide(12, 2)
-    print(result)
-    print(divide(9, 3))
-    print(divide(result, 3))
+result = divide(12, 2)
+print(result)
+print(divide(9, 3))
+print(divide(result, 3))
 ```
 
 
@@ -205,14 +205,14 @@ Exercises A: Define functions
   Your first function would look something like this:
 
     ```python
-        def celsius_to_fahrenheit(celsius):
-            # You complete this part
-            ...
+    def celsius_to_fahrenheit(celsius):
+        # You complete this part
+        ...
 
-        print(celsius_to_fahrenheit(0))  # Water freezes
-        print(celsius_to_fahrenheit(100))  # Water boils
+    print(celsius_to_fahrenheit(0))  # Water freezes
+    print(celsius_to_fahrenheit(100))  # Water boils
 
-        # And you finish the other way of the conversion.
+    # And you finish the other way of the conversion.
     ```
 
 * Previously we wrote a program for this, this time let's write a function

@@ -29,12 +29,16 @@ This can be convenient when a string need to contain the other quotes inside.  F
 
 Now it becomes clear that, when we wrote our first program, we already used strings without knowing it:
 
-    print("hello")
+```python
+print("hello")
+```
 
 So you can also print a number:
 
-    print(12345)
-    print(3.14)
+```python
+print(12345)
+print(3.14)
+```
 
 Go play it in our [online playground](https://trinket.io/embed/python3/c636463f9a).
 
@@ -44,8 +48,10 @@ Know the Types
 
 Things can get tricky when we consider a number `3.14` and a string `"3.14"`.
 
-    print(3.14)
-    print("3.14")
+```python
+print(3.14)
+print("3.14")
+```
 
 They display exactly same on the screen. But again, their actual types are different.
 
@@ -57,12 +63,14 @@ which means "go examine the type of number 123, and then print it on screen to l
 Now, try these in the online playground yourself.
 Try to predict the results by yourself first, and then compare your prediction with the real result.
 
-    print( type(123) )
-    print( type(3.14) )
-    print( type("hello") )
-    print( type('hello') )
-    print( type("123") )
-    print( type("3.14") )
+```python
+print( type(123) )
+print( type(3.14) )
+print( type("hello") )
+print( type('hello') )
+print( type("123") )
+print( type("3.14") )
+```
 
 Note: in the example above, we added extra space around the `type(...)` part,
 only to help you to differentiate them between others. In practice we do not normally do so,
