@@ -4,25 +4,29 @@ The `if` statement
 Now it is time to teach your program to change its "flow" based on some conditions.
 We use "if" statement.
 
-    book = 25  # You can change this value later and run your program again
-    if book > 24:
-        print("I read more than 2 dozens books in summer.")
-        print("I enjoy them.")
-    print("No matter how many books I read, I enjoy my summer.")
+```python
+book = 25  # You can change this value later and run your program again
+if book > 24:
+    print("I read more than 2 dozens books in summer.")
+    print("I enjoy them.")
+print("No matter how many books I read, I enjoy my summer.")
+```
 
 Run it in playground.
 Try to change the "book" to any number no larger than 24, and run it again.
 
 You can optionally add an "else" statement to your program:
 
-    book = 25  # You can change this value and run your program again
-    if book > 24:
-        print("I read more than 2 dozens books in summer.")
-        print("I enjoy them.")
-    else:
-        print("I did not read more than 2 dozens books in summer.")
-        print("But that is fine.")
-    print("No matter how many books I read, I enjoy my summer.")
+```python
+book = 25  # You can change this value and run your program again
+if book > 24:
+    print("I read more than 2 dozens books in summer.")
+    print("I enjoy them.")
+else:
+    print("I did not read more than 2 dozens books in summer.")
+    print("But that is fine.")
+print("No matter how many books I read, I enjoy my summer.")
+```
 
 So, here is the usual format of "if" (and "format" is the fancy way to say rule):
 
@@ -38,31 +42,35 @@ So, here is the usual format of "if" (and "format" is the fancy way to say rule)
 
 You can also write an if...else inside another "if" or "else":
 
-    book = 25  # You can change this value and run your program again
-    if book > 24:
-        print("I read more than 2 dozens books in summer.")
+```python
+book = 25  # You can change this value and run your program again
+if book > 24:
+    print("I read more than 2 dozens books in summer.")
+else:
+    if book > 12:
+        print("I read more than 1 dozen books")
     else:
-        if book > 12:
-            print("I read more than 1 dozen books")
+        if book > 2:
+            print("I read some books")
         else:
-            if book > 2:
-                print("I read some books")
-            else:
-                print("I read no more than 2 books")
-    print("No matter how many books I read, I enjoy my summer.")
+            print("I read no more than 2 books")
+print("No matter how many books I read, I enjoy my summer.")
+```
 
 It is better to write the previous program in "elif", to avoid excess indent:
 
-    book = 25  # You can change this value and run your program again
-    if book > 24:
-        print("I read more than 2 dozens books in summer.")
-    elif book > 12:
-        print("I read more than 1 dozen books")
-    elif book > 2:
-        print("I read some books")
-    else:
-        print("I read no more than 2 books")
-    print("No matter how many books I read, I enjoy my summer.")
+```python
+book = 25  # You can change this value and run your program again
+if book > 24:
+    print("I read more than 2 dozens books in summer.")
+elif book > 12:
+    print("I read more than 1 dozen books")
+elif book > 2:
+    print("I read some books")
+else:
+    print("I read no more than 2 books")
+print("No matter how many books I read, I enjoy my summer.")
+```
 
 Now, as an exercise, can you modify the program to say proper sentence
 when you read one book and when you read no book at all?
@@ -90,12 +98,14 @@ chapter [[Variable and Assignment]], and check whether Y % X equals zero.
 
 Your program will go like this. Please replace those `...` with real commands.
 
-    y = 2018
-    if y % ... :
-        print("this is a ... year")
-    elif ...:
-        print("this is a ... year")
-    elif ...:
-        ...
+```python
+y = 2018
+if y % ... :
+    print("this is a ... year")
+elif ...:
+    print("this is a ... year")
+elif ...:
     ...
+...
+```
 

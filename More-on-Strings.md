@@ -68,9 +68,11 @@ the second letter is `s[1]`, etc..
 And, for a 5-letter-long string "world", its last letter would be `s[4]`;
 attempting `s[5]` would give you an error named "IndexError", and rightfully so.
 
-    s = "world"
-    print(s[3], s[1], s[2], s[4])  # What will you see?
-    print(s[5])  # Try this
+```python
+s = "world"
+print(s[3], s[1], s[2], s[4])  # What will you see?
+print(s[5])  # Try this
+```
 
 To access the last letter of a string variable `s` regardless of its length,
 you could write it as `s[len(s) - 1]`. It would work, but there is a better way.
@@ -123,13 +125,15 @@ If it was not specified, the default value is 1, meaning each letter is wanted,
 that's why `s[1:100]` gives you "ello".
 But consider the following example, we use step of 2 to pick every other letter from a slice.
 
-    s = "abcdefghijlmn"  # 14 letters here
-    print(s[::2])  # So both the start and the end are absent,
-                   # which means slice from the very beginning to the very end,
-                   # i.e. the entire string,
-                   # but then the step 2 means after choosing the 0-th letter "a",
-                   # we would step to 0+2=2 position and pick letter "c", and so on.
-    # The result would be "acegikm"
+```python
+s = "abcdefghijlmn"  # 14 letters here
+print(s[::2])  # So both the start and the end are absent,
+               # which means slice from the very beginning to the very end,
+               # i.e. the entire string,
+               # but then the step 2 means after choosing the 0-th letter "a",
+               # we would step to 0+2=2 position and pick letter "c", and so on.
+# The result would be "acegikm"
+```
 
 This trick is not used very often, so don't be frustrated if you feel it somewhat challenging.
 Just know that there is such a thing, so that in future you can come back to here when you need it.
