@@ -88,7 +88,15 @@ So they define a rule to determine whether any given year is leap year or not:
 "Leap years occur mostly every 4 years, but every 100 years we skip a leap year
 unless the year is divisible by 400."
 
-![Leap Year](https://upload.wikimedia.org/wikipedia/en/1/10/Leap_Centuries.jpg)
+We list year 1 to year 400 in the table below. Normal years are crossed out.
+Pay attention to the last column.
+
+|     |     |     | Leap<br>years |     |     |     | Leap<br>years | ... | Leap<br>years |      |      |      | Only 1 leap year<br>in every 4 rows |
+|-----|-----|-----|---------------|-----|-----|-----|---------------|-----|---------------|------|------|------|-------------------------------------|
+| ~1~ | ~2~ | ~3~ | 4             | ~5~ | ~6~ | ~7~ | 8             | ... | 96            | ~97~ | ~98~ | ~99~ | **~100~**                           |
+| ~101~ | ~102~ | ~103~ | 104     | ~105~ | ~106~ | ~107~ | 108     | ... | 196           | ~197~  | ~198~  | ~199~  | **~200~**                     |
+| ~201~ | ~202~ | ~203~ | 204     | ~205~ | ~206~ | ~207~ | 208     | ... | 296           | ~297~  | ~298~  | ~299~  | **~300~**                     |
+| ~301~ | ~302~ | ~303~ | 304     | ~305~ | ~306~ | ~307~ | 308     | ... | 396           | ~397~  | ~398~  | ~399~  | **400**                       |
 
 Now, can you translate the rules above into a program?
 
