@@ -62,8 +62,8 @@ the yellow and red heart parts are local.
 
 <table>
 <tr>
-    <th>Global? (A heart means "yes")</th>
-    <th>Local? (A heart means "yes")</th>
+    <th>Can this part of program access Global variables? (A heart means "yes")</th>
+    <th>Can this part of program access Local variables? (A heart means "yes")</th>
     <th>Program</th>
 </tr>
 <tr><td>&#x1F499</td> <td></td>
@@ -216,14 +216,14 @@ because of its convenience:
 * Each function call requires less typing,
   such as `subtract()` instead of `subtract(x, y)`.
 
-But it is actually difficult for a new user (or a future you) to use:
+But it is actually difficult for the next programmer (or a future you) to use:
 
-* User would not know what variable names a function requires,
+* That programmer would not know what variable names a function requires,
   when reading its signature.
   They are forced to read the function's (potentially long) implementation.
-* Another user's program might already use variables named "total = 9", "used = 1".
-  They can not use the above function, unless:
-  + They either change all their more meaningful `total` & `used` to `x` & `y`,
+* Another programmer's program might already use variables named "total = 9", "used = 1".
+  They can not use your `subtract()` function, unless:
+  + They either change all their more meaningful `total` & `used` to your vague `x` & `y`,
     which is undesirable and tedius.
   + Or they have to modify your function, but then, by definition,
     your function is not reusable,
@@ -232,7 +232,7 @@ But it is actually difficult for a new user (or a future you) to use:
 
 And it is difficult to maintain:
 
-* Someday your user might change his program's variable names,
+* Someday the next programmer might change his program's variable names,
   without realizing/remembering that a name defined in their program,
   is actually determined by a function somewhere.
 
@@ -295,15 +295,15 @@ print("my global x is still", x)
 Run this program. And understand this explanation.
 
 * From the perspective of `good_function()`,
-  it merely works like there was a variable, but you do not use it (and rightfully so),
-  you redefine a same-name variable, and then you use the new variable since then.
+  it simply does not know or care whether there is a global variable *x*.
+  You redefine a same-name variable, and then you use the new variable since then.
 * Everything happens inside a function, is wrapped inside the function,
-  they will not affect anything outside of that local scope. Which is good!
+  they will not affect anything outside of that local scope. And that is good!
   So, from the perspective of the global program, nothing happened on `x`.
   Its value remains same, as expected.
 * All these are exactly what we want:
   the global and the `good_function()` both behave expectedly,
-  with or without the other part exists. That's what we mean by
+  with or without each other exists. That's what we mean by
   "a stand-alone, self-contained, reusable building block".
 
 Things become tricky, if `good_function()` becomes naughty to access global `x`.
